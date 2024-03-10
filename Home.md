@@ -29,10 +29,10 @@ Index
 
 2. [Design](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/wiki/Audio)
 
-3. UI
+3. UI(https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/wiki/Audio)
 
-4. Audio
+4. Audio(https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/wiki/Audio)
 
-5. Art
+5. Art(https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/wiki/Audio)
 
 

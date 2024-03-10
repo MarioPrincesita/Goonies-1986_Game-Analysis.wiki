@@ -98,4 +98,31 @@ It leaves a lasting legacy in the realm of home computing, fostering a vibrant c
 
 With its powerful CPU, advanced graphics capabilities, efficient memory management, and immersive audio experience, the MSX remains an iconic symbol of innovation and creativity and continues to captivate and inspire users worldwide, embodying a timeless charm and innovation in computing history.
 
+# History of the game
+
+"The Goonies" for the MSX is a notable game based on the popular 1985 adventure-comedy film of the same name. Here's a brief overview of its history:
+
+The game was developed by Konami, a renowned Japanese video game developer and publisher known for creating many iconic titles in the 1980s and beyond. It was released for the MSX platform in 1986.
+
+## Hardware:
+
+The MSX (MicroSoft eXtended) is a standardized home computer architecture that was popular in the 1980s, especially in Japan and several European countries. It was a collaborative effort led by Microsoft and supported by various computer manufacturers. 
+The MSX platform encompassed a range of compatible computers, each with its own specifications, but all adhering to the MSX standard.
+
+## History of Versions:
+
+The MSX version of "The Goonies" was one of the earlier adaptations of the game. It featured platformer gameplay with puzzle elements, loosely following the plot of the movie. Players controlled Sloth, the protagonist, as he navigated through various levels to rescue his friends and find hidden treasure.
+
+There were several other versions of "The Goonies" released for different platforms around the same time. For instance, there were versions for the Nintendo Entertainment System (NES), the Family Computer Disk System (FDS), and the arcade.
+
+![maxresdefault](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776319/4b2c39f8-4bd2-4de1-9dfc-d35c36d994b1)
+
+Each version had its own unique features and gameplay mechanics, but they all shared the same basic premise of navigating through levels, solving puzzles, and avoiding or defeating enemies.
+
+Despite not being a groundbreaking or critically acclaimed game, "The Goonies" holds nostalgic value for many gamers who grew up playing it during the 1980s. It is remembered fondly as a tie-in to the beloved movie and for its simple yet entertaining gameplay.
+
+![feat-goonies-2](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776319/b5a4830a-64da-4159-9031-3f0e8f4dd62a)
+
+Overall, "The Goonies" for the MSX, along with its counterparts on other platforms, remains a notable part of gaming history, showcasing the early efforts of developers to create tie-in games for popular movies.
+
 

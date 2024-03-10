@@ -14,3 +14,5 @@ Mario  Martos Rodríguez - [@MarioPrincesita](https://github.com/MarioPrincesita
 
 Dídac Sillue Cecilia - [@digui048](https://github.com/digui048)
 
+
+**AQUI FALTA PONER LA FOTO DE EQUIPO**

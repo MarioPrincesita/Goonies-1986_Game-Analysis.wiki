@@ -20,14 +20,14 @@ Dídac Sillue Cecilia - [@digui048](https://github.com/digui048)
 
 1. Index
 
-1. General analysis
+2. General analysis
 
-1. Design
+3. Design
 
-1. UI
+4. UI
 
-1. Audio
+5. Audio
 
-1. Art
+6. Art
 
 

@@ -62,3 +62,24 @@ You can earn points by doing the following actions:
 | <img width="10" alt="goonies" src="https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776249/0f708fa9-c54f-44a2-8285-6add238b305e"> | Saving one of the Goonies | 2.000 |
 | <img width="13" alt="complete" src="https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776249/0e2111a2-7a82-4319-b342-c74ef646751a"> | Completing one stage | 10.000 |
 
+## Characters and Components of the game
+
+Player-controlled character: Sloth
+Take charge of the benevolent colossal companion aiding the Goonies in their quest to discover the treasure and navigate through the intricate maze.
+Antagonists: Fratelli Gang members
+These adversaries are relentless in their pursuit, aiming to track down and capture the Goonies who have inadvertently entered the Gang's concealed lair. Armed and posing a threat, they are formidable foes.
+Unlocking tools: Keys
+These essential items serve to liberate the Goonies from their confines. Exercise caution, as a single cage may feature multiple keyholes.
+Treasure coins: Doubloons
+Gold coins originating from One-Eyed Willy's treasure trove. Utilize these coins to enhance your score.
+
+Loot Pouches
+
+Within these pouches lie various tools to aid in the Goonies' rescue mission. However, exercise caution, as occasionally they may hold something undesirable!
+
+
+Additional treasures consist of...
+
+Shields, enchantments, puzzles, hyper shoes, helmets, torches, time-stopping devices, and magical capes. Each item has distinct effects on the enemy, and its impact may vary based on its color. Solve the mystery to unveil these valuable items!
+
+

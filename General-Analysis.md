@@ -9,5 +9,12 @@ It was first released on the Japanese Famicom in 1986 and quickly ported to the 
 # Similar games
 
 ## Milon's Secret Castle
-_Released Nov 13, 1986_
+
+<img src="https://www.giantbomb.com/a/uploads/scale_small/9/93770/2362071-nes_milonssecretcastle.jpg" width="400" height="600" /> <img src="https://www.giantbomb.com/a/uploads/original/0/4231/1006411-4.png" width="350" height="300" /> <img src="https://www.giantbomb.com/a/uploads/original/0/4231/1006407-2.png" width="350" height="300" />
+<= _Released Nov 13, 1986_
+
+Milon's Secret Castle is a platforming game for the NES released by Hudson Soft in 1986 in Japan and 1988 in North America.
+
+The game takes place in the land of Hudson, where an evil warlord has arrived from the North and has robbed the people of all the music instruments that they use to communicate. Players take control of Milon who is tasked with entering the secret castle to save Princess Eliza. To do so, the player must venture through multiple rooms and slowly work up the four floors of the castle. The game has a music theme to it, as the people are supposed to communicate with musical instruments.
+
 

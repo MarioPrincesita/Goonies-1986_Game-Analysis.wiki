@@ -21,13 +21,13 @@ Here there is all the FX sounds you hear along the first stage:
 | :---: | --- |
 | Jump | Jump |
 | Hit | Hit |
-| Rescue | Rescue |
+| Save | Save |
 | Punch | Punch |
-| Pick up key | PickUpKey |
-| Put key | PutKey |
-| Portal | Portal |
-| Open door | OpenDoor |
-| Enemy death | EnemyDeath |
+| Key | Key |
+| Insert key | InsertKey |
+| Transport | Transport |
+| Door | Door |
+| Enemy destroyed | EnemyDestroyed |
 | Game Over | GameOver |
 | The End | TheEnd |
 

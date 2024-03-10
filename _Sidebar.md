@@ -1,4 +1,4 @@
-**SIDEBAR**
+**Wiki Index**
 
 [HOME](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/wiki)
 

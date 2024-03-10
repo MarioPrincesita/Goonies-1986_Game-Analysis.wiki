@@ -17,5 +17,6 @@ This game has five separate stages of increasing difficulty:
 
 * In total, the game encompasses one hundred distinct action screens, but our team would pay tribute with one stage.
 
-<img src="http://msxsolutions.msxblue.com/maps/goonies.png" width="500" height="500" />
+<img width="845" alt="Stage_01_Goonies_MSX" src="https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776319/f9d34390-a11a-4ed5-95d4-e40a6543b262">
+
 

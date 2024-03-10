@@ -64,7 +64,7 @@ You can earn points by doing the following actions:
 
 ## Characters and Components of the game
 
-### Player-controlled character: Sloth
+* ### Player-controlled character: Sloth
 Take charge of the benevolent colossal companion aiding the Goonies in their quest to discover the treasure and navigate through the intricate maze.
 
 * ### Antagonists: Fratelli Gang members
@@ -73,7 +73,7 @@ These adversaries are relentless in their pursuit, aiming to track down and capt
 > ### Unlocking tools: Keys
 These essential items serve to liberate the Goonies from their confines. Exercise caution, as a single cage may feature multiple keyholes.
 
-### Treasure coins: Doubloons
+> ### Treasure coins: Doubloons
 Gold coins originating from One-Eyed Willy's treasure trove. Utilize these coins to enhance your score.
 
 ### Loot Pouches

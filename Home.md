@@ -25,9 +25,9 @@ ________________________________________________________________________________
 
 Index
 
-1. General analysis
+1. [General analysis](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/wiki/Art)
 
-2. Design
+2. [Design](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/wiki/Audio)
 
 3. UI
 

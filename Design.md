@@ -50,7 +50,7 @@ This game has five separate stages of increasing difficulty:
 
 You can earn points by doing the following actions:
 
-| Image | Action | Points |
+| **Image** | **Action** | **Points** |
 | :---: | --- | --- |
 | ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Knocking out a skull | 50 |
 | ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Knocking out a skeleton | 100 |

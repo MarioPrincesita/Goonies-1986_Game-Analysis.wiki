@@ -1,1 +1,7 @@
-.
+| Scene | Music | Image |
+| :---: | --- | --- |
+| First Scene | The Goonies 'R' Good Enough | <img width="562" alt="First Scene" src="https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776319/baa086d3-8c8a-4066-a59c-5a7046674fee"> |
+| Second Scene | Underground cave | <img width="154" alt="Captura de pantalla 2024-03-10 170058" src="https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776319/11abd19f-06e6-43aa-9fd2-dd6d05a31813">|
+| Third Scene | The Goonies 'R' Good Enough “Alternative” | <img width="255" alt="scene3" src="https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776319/57f0568c-2124-4bfa-9e2c-f55f87ef1f36">|
+| Fourth Scene |  |<img width="337" alt="Fourth scene" src="https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776319/1612ad47-c21a-445b-9d4c-ca56374135da">|
+| Fifth Scene | NOMBRE | <img width="422" alt="Scene 5" src="https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776319/e4aeadf8-61a6-49cc-8569-fb48b19a482c">|

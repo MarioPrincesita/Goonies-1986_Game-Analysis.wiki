@@ -19,4 +19,30 @@ This game has five separate stages of increasing difficulty:
 
 <img width="845" alt="Stage_01_Goonies_MSX" src="https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776319/f9d34390-a11a-4ed5-95d4-e40a6543b262">
 
+> Stage 01
 
+
+## Gameplay
+
+![3bqz1433aakb1](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776249/90274598-4f4c-4268-b2b3-67fd35ae214c)
+
+
+* This game is designed for a single player competing against the computer.
+
+* The action can be controlled either with a joystick or from the keyboard of your computer.
+
+* Press the Shot Button on the joystick or the Space Bar on your keyboard to start the game.
+
+* An interesting feature of this game is that you have to keep in mind your level of VITALITY and EXPERIENCE as a player. You start off with 100% vitality and zero experience. These levels are indicated on your computer screen. 
+
+* As you proceed through the game and run into obstacles, your vitality naturally decreases.
+
+* On the other hand, your level of experience will increase as you successfully dispose of the horrors (like the skulls and skeletons) you meet in the underground maze. When your experience level reaches 100%, your vitality will increase.
+
+* You can knock out the members of the Fratelli Gang, but remember that you don't gain any "experience" from this!
+
+* Once you succeed in rescuing all seven of the Goonies from the underground maze of tunnels, the next stage of the game will begin.
+
+* You can also increase your vitality level by grabbing up any canisters of VITALITY DRINK you see in an empty cage that has no Goonies trapped in it
+
+* To stop the action momentarily, press the [F-1] key. This will freeze the screen. Pressing the [F-1] key again will restart the game.

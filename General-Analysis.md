@@ -10,9 +10,11 @@ It was first released on the Japanese Famicom in 1986 and quickly ported to the 
 
 ## Milon's Secret Castle
 
-<img src="https://www.giantbomb.com/a/uploads/scale_small/9/93770/2362071-nes_milonssecretcastle.jpg" width="400" height="600" /> <img src="https://www.giantbomb.com/a/uploads/original/0/4231/1006411-4.png" width="350" height="300" /> 
+<img src="https://www.giantbomb.com/a/uploads/scale_small/9/93770/2362071-nes_milonssecretcastle.jpg" width="400" height="600" /> 
 
+<img src="https://www.giantbomb.com/a/uploads/original/0/4231/1006411-4.png" width="350" height="300" /> 
 <img src="https://www.giantbomb.com/a/uploads/original/0/4231/1006407-2.png" width="350" height="300" />
+
 >_Released Nov 13, 1986_
 
 Milon's Secret Castle is a platforming game for the NES released by Hudson Soft in 1986 in Japan and 1988 in North America.

@@ -15,7 +15,7 @@ The creation of this game involved building it entirely from the ground up using
 GitHub: [@MarioPrincesita](https://github.com/MarioPrincesita)
 
 
-> **Programmer and Designer*: Dídac Sillue Cecilia
+> **Programmer and Designer**: Dídac Sillue Cecilia
 
 GitHub: [@digui048](https://github.com/digui048)
 

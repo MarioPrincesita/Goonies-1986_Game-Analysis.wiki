@@ -10,17 +10,15 @@ The creation of this game involved building it entirely from the ground up using
 
 ## About us
 
-### **Mario Martos Rodríguez** 
+ROL QUE INTERPRETA: **Mario Martos Rodríguez** 
 
 GitHub: [@MarioPrincesita](https://github.com/MarioPrincesita)
 
-Roles: **AQUI FALTA PONER LOS ROLES**
 
-### **Dídac Sillue Cecilia** 
+ROL QUE INTERPRETA: **Dídac Sillue Cecilia** 
 
 GitHub: [@digui048](https://github.com/digui048)
 
-Roles: **AQUI FALTA PONER LOS ROLES**
 
 
 **AQUI FALTA PONER LA FOTO DE EQUIPO**____________________________________________________________

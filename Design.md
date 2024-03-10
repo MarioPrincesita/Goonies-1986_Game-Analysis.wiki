@@ -2,7 +2,7 @@
 
 The narrative unfolds in the quiet coastal town of Cauldron Point, situated in a region called the Goon Docks. The protagonists, known as the Goonies, comprise a group of local youngsters - Mikey, Brand, Mouth, Chunk, and Data. 
 
-<img src="https://images6.alphacoders.com/566/566278.jpg" width="900" height="400" />
+<img src="https://images6.alphacoders.com/566/566278.jpg" width="900" height="1000" />
 
 One fateful day, they stumble upon an ancient treasure map in Mikey's attic. According to Data, it is believed to lead to the legendary concealed riches of the infamous local pirate, One-Eyed Willy. The inclusion of the girls, Andy and Stef, adds to the Goonies' ranks, initiating an adventurous journey. However, the seemingly harmless underground passages they explore turn out to be the refuge of the Fratelli Gang, leading to the Goonies' entrapment.
 

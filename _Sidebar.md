@@ -1,4 +1,4 @@
-Index
+**SIDEBAR**
 
 1. [General analysis](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/wiki/General-Analysis)
 

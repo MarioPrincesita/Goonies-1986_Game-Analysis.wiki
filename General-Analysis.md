@@ -63,7 +63,36 @@ The following images represent the prices of the existing content related to the
 
 ![imagen_2024-03-10_201547921](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776319/65d62db6-bc6d-4610-a718-d3d98ebbad1b)
 ![imagen_2024-03-10_201651438](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776319/9561fb4f-66d9-48d2-bf70-5ba028254378)
+>_See the actual web in real-time here: https://www.pricecharting.com/game/jp-msx/goonies_
+
+# Technical profile
+
+With its inception in the early 1980s, the MSX (Machine with Software eXchangeability) hardware emerged as a pioneering standardized computing platform. It aimed to unify software and hardware development in the home computing sector, fostering an ecosystem of creativity and innovation.
+
+## MSX Hardware
+
+### Central Processing Unit (CPU):
+
+The MSX architecture is powered by the Zilog Z80 processor, renowned for its compatibility with the Intel 8080 and its efficient operation. Running at a clock speed typically around 3.58 MHz, the Z80 ensures robust performance and compatibility with a wide range of software titles.
+
+### Graphics Processing Unit (GPU):
+
+Driving visual output on the MSX platform is the V9938 GPU (Graphics Processing Unit), notably featured in the MSX2 series. With support for various graphics modes, including text and graphic modes with resolutions up to 512x212 pixels, the V9938 offers smooth rendering and hardware-accelerated graphics capabilities.
+
+### Memory:
+
+Memory management is a cornerstone of the MSX architecture. With RAM typically ranging from 64 KB to 512 KB, the system provides ample space for program execution and data storage. VRAM, ranging from 16 KB to 128 KB, is dedicated to handling graphical data and screen buffers, ensuring seamless rendering of visuals.
+
+### Audio:
+
+Enhancing the multimedia experience on the MSX is the PSG (Programmable Sound Generator) chip. Capable of producing rich soundscapes with three square wave sound channels and one noise channel, the PSG adds depth and immersion to gaming and multimedia applications.
 
 
+### Expansion and Connectivity:
 
+The MSX hardware offers expandability through its expansion slots, accommodating cartridges and peripherals. This facilitates integration with floppy disk drives, printers, MIDI devices, and more, extending the functionality and versatility of the MSX platform.
 
+The MSX hardware represents a pivotal chapter in the evolution of home computing. 
+It leaves a lasting legacy in the realm of home computing, fostering a vibrant community of enthusiasts, developers, and retro-gamers. 
+
+With its powerful CPU, advanced graphics capabilities, efficient memory management, and immersive audio experience, the MSX remains an iconic symbol of innovation and creativity and continues to captivate and inspire users worldwide, embodying a timeless charm and innovation in computing history.

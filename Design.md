@@ -45,3 +45,14 @@ This game has five separate stages of increasing difficulty:
 * To stop the action momentarily, press the [F-1] key. This will freeze the screen. Pressing the [F-1] key again will restart the game.
 
 ![3bqz1433aakb1](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776249/90274598-4f4c-4268-b2b3-67fd35ae214c)
+
+## Scoring
+
+These destructible elements spawn an enemy periodically.
+
+| Image | Reference name  | Hit points | Score value | Description | Enemy they spawn | Appears in levels |
+| :---: | --- | --- | --- | --- | --- | --- |
+| ![Spawn Spam](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Spawn Spam | 50 | 500 | It is located on top of some vertical buildings in level 2. | Spam |2 |
+| ![Spawn jumping mech](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnJumpingEnemy.png) | Spawn jumping mech | 55 | 500 | It is located on top of a ship in level 3. The ship emerges from the water periodically and at that moment is when it spawns a jumping mech. | Jumping mech |3 |
+| ![Spawn intergalactic fighters](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Spawn%20intergalactic%20fighters.png) | Spawn intergalactic fighters | 310 | 1000 | It is on the exterior of the ship, but you only destroy it from the inside, in the room where mechs spawn. | Intergalactic fighters |5 |
+| ![Spawn armored enemy](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnArmoredEnemy.png) | Spawn armored enemy | 50 | 500 | It is located in the lower back part of the ship next to the missile launcher. | Armored enemy | 5 |

@@ -52,12 +52,13 @@ You can earn points by doing the following actions:
 
 | Image | Action | Points |
 | :---: | --- | --- |
-| ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| NOMBRE | 50 |
-| ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| NOMBRE | 50 |
-| ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| NOMBRE | 50 |
-| ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| NOMBRE | 50 |
-| ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| NOMBRE | 50 |
-| ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| NOMBRE | 50 |
-| ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| NOMBRE | 50 |
-| ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| NOMBRE | 50 |
+| ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Knocking out a skull | 50 |
+| ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Knocking out a skeleton | 100 |
+| ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Knocking out a bat | 100 |
+| ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Knocking out a Fratelli Gang member | 200 |
+| ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Grabbing a key to the cage | 200 |
+| ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Grabbing a doubloon | 500 |
+| ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Grabbing a treasure sack | 1.000 |
+| ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Saving one of the Goonies | 2.000 |
+| ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Completing one stage | 10.000 |
 

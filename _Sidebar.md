@@ -2,6 +2,7 @@
 
 [HOME](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/wiki)
 
+
 1. [General analysis](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/wiki/General-Analysis)
 
 2. [Design](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/wiki/Design)

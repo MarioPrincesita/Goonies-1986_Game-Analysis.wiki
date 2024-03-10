@@ -45,5 +45,25 @@ In Mappy, the player is the titular police mouse, whose goal is to recover stole
 
 <img src="https://www.retrogames.cz/games/008/NES_02.gif" width="400" height="300" /> <img src="https://www.retrogames.cz/games/008/NES_03.gif" width="400" height="300" />
 
+## Elevator Action
+<img src="https://www.giantbomb.com/a/uploads/scale_small/9/93770/2361694-nes_elevatoraction.jpg" width="400" height="600" /> 
+
+>_Released 1985_
+
+
+The player assumes the role of a spy codename: "Otto", who infiltrates buildings filled with elevators. The goal is to collect secret documents from the building, while moving from floor to floor using an increasingly complex series of elevators. Enemy agents appear from behind closed doors, and Otto must outwit them via force or evasion. Successful completion of a level involves collecting the secret documents and traversing the building from top to bottom. In the lower floors of the building, the elevator systems are so complex that some puzzle-solving skills are needed.
+
+<img src="https://www.retrogames.cz/games/021/NES_01.gif" width="400" height="350" /> <img src="https://www.gamespot.com/a/uploads/original/gamespot/images/2007/077/reviews/785088-938539_20070319_002.jpg" width="400" height="300" />
+
+# Market positioning (achievements, sales, awards)
+
+It is almost impossible to find data related to achievements, sales, or awards; probably due to the age of the game, and it could be assumed that it is also, due to its low popularity. However, original physical copies of the game, manuals, etc. can still be found around some places over the internet.
+
+The following images represent the prices of the existing content related to the MSX ‘The Goonies’:
+
+![imagen_2024-03-10_201547921](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776319/65d62db6-bc6d-4610-a718-d3d98ebbad1b)
+![imagen_2024-03-10_201651438](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776319/9561fb4f-66d9-48d2-bf70-5ba028254378)
+
+
 
 

@@ -53,12 +53,12 @@ You can earn points by doing the following actions:
 | **Image** | **Action** | **Points** |
 | :---: | --- | --- |
 | ![Skull](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776249/51fc41bc-67d5-4da5-8b37-4d357ca03ac9)| Knocking out a skull | 50 |
-| ![skeleton](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Knocking out a skeleton | 100 |
-| ![Bat](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776249/30140c98-fa68-4d38-95dc-449949f73c29) | Knocking out a bat | 100 |
+| <img width="12" alt="skeleton" src="https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776249/d5b631a8-ed6d-4e63-be98-b1f141d3dbb9"> | Knocking out a skeleton | 100 |
+| ![Bat](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776249/30140c98-fa68-4d38-95dc-449949f73c29)| Knocking out a bat | 100 |
 | <img width="27" alt="fratelli" src="https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776249/fffabc89-82ac-48a8-a4a8-eb6ef98f3b09"> | Knocking out a Fratelli Gang member | 200 |
-| ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Grabbing a key to the cage | 200 |
-| ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Grabbing a doubloon | 500 |
-| ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Grabbing a treasure sack | 1.000 |
-| ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Saving one of the Goonies | 2.000 |
-| ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Completing one stage | 10.000 |
+| <img width="5" alt="key" src="https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776249/4d943050-462f-427e-8a2a-c3e74153f08d"> | Grabbing a key to the cage | 200 |
+| <img width="13" alt="dublon" src="https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776249/a8fe3067-5a57-4e10-83c1-9fac0fd1a0c7"> | Grabbing a doubloon | 500 |
+| <img width="5" alt="treasure stack" src="https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776249/b6c05bf2-d501-430d-9cfa-65620bd1045f"> | Grabbing a treasure sack | 1.000 |
+| <img width="10" alt="goonies" src="https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776249/0f708fa9-c54f-44a2-8285-6add238b305e"> | Saving one of the Goonies | 2.000 |
+| <img width="13" alt="complete" src="https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776249/0e2111a2-7a82-4319-b342-c74ef646751a"> | Completing one stage | 10.000 |
 

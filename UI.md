@@ -1,12 +1,7 @@
 ## Workflow of UI elements
 
-XXXXXXXXXXXXXX
+![Workflow (1)](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776249/e98ea224-0ece-459e-bb9d-cbdf8e2aa588)
 
-XXXXXXXXXXXXXX
-
-XXXXXXXXXXXXXX
-
-XXXXXXXXXXXXXX
 
 ## HUD Analysis
 

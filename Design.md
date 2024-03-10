@@ -24,9 +24,6 @@ This game has five separate stages of increasing difficulty:
 
 ## Gameplay
 
-![3bqz1433aakb1](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776249/90274598-4f4c-4268-b2b3-67fd35ae214c)
-
-
 * This game is designed for a single player competing against the computer.
 
 * The action can be controlled either with a joystick or from the keyboard of your computer.
@@ -46,3 +43,5 @@ This game has five separate stages of increasing difficulty:
 * You can also increase your vitality level by grabbing up any canisters of VITALITY DRINK you see in an empty cage that has no Goonies trapped in it
 
 * To stop the action momentarily, press the [F-1] key. This will freeze the screen. Pressing the [F-1] key again will restart the game.
+
+![3bqz1433aakb1](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776249/90274598-4f4c-4268-b2b3-67fd35ae214c)

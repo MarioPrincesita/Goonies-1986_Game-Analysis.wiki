@@ -22,4 +22,4 @@ In essence, "The Goonies" for the MSX delivers a rich and engaging experience th
 
 To acquire the sprites, we stumbled upon a substantial, jumbled sprite sheet from the game online. Subsequently, we utilized Adobe Photoshop to eliminate the background and meticulously arranged the sprites into distinct sprite sheets.
 
-Click here to access all the sprites.
+[Click here](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/tree/main/Assets) to access all the sprites.

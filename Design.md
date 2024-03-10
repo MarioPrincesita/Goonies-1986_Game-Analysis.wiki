@@ -52,9 +52,9 @@ You can earn points by doing the following actions:
 
 | **Image** | **Action** | **Points** |
 | :---: | --- | --- |
-| ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Knocking out a skull | 50 |
-| ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Knocking out a skeleton | 100 |
-| ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Knocking out a bat | 100 |
+| ![Skull](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776249/51fc41bc-67d5-4da5-8b37-4d357ca03ac9)| Knocking out a skull | 50 |
+| ![skeleton](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Knocking out a skeleton | 100 |
+| ![Bat](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776249/30140c98-fa68-4d38-95dc-449949f73c29) | Knocking out a bat | 100 |
 | ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Knocking out a Fratelli Gang member | 200 |
 | ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Grabbing a key to the cage | 200 |
 | ![NOMBRE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Grabbing a doubloon | 500 |

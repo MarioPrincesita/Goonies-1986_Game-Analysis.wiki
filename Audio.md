@@ -11,3 +11,24 @@ Here there is all the soundtrack it sounds along the first stage:
 | Third Scene | The Goonies 'R' Good Enough “Alternative” | <img width="255" alt="scene3" src="https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776319/57f0568c-2124-4bfa-9e2c-f55f87ef1f36">|
 | Fourth Scene | Underground cave |<img width="337" alt="Fourth scene" src="https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776319/1612ad47-c21a-445b-9d4c-ca56374135da">|
 | Fifth Scene | Underground cave | <img width="422" alt="Scene 5" src="https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776319/e4aeadf8-61a6-49cc-8569-fb48b19a482c">|
+
+# FX Sounds
+
+Here there is all the FX sounds you hear along the first stage:
+
+
+| Action | Sound |
+| :---: | --- |
+
+| Jump | Jump |
+| Hit | Hit |
+| Rescue | Rescue |
+| Punch | Punch |
+| Pick up key | PickUpKey |
+| Put key | PutKey |
+| Portal | Portal |
+| Open door | OpenDoor |
+| Enemy death | EnemyDeath |
+| Game Over | GameOver |
+| The End | TheEnd |
+

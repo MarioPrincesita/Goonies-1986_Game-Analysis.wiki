@@ -5,3 +5,12 @@ The narrative unfolds in the quiet coastal town of Cauldron Point, situated in a
 One fateful day, they stumble upon an ancient treasure map in Mikey's attic. According to Data, it is believed to lead to the legendary concealed riches of the infamous local pirate, One-Eyed Willy. The inclusion of the girls, Andy and Stef, adds to the Goonies' ranks, initiating an adventurous journey. However, the seemingly harmless underground passages they explore turn out to be the refuge of the Fratelli Gang, leading to the Goonies' entrapment.
 
 Fortunately, the Goonies find an influential ally in the gentle giant Sloth. As you engage in this game, you assume the role of Sloth! Your mission is to assist the Goonies in uncovering the treasure and safely escaping to prevent the demolition of the Goon Docks.
+
+
+## Analysis of each level
+
+This game has five separate stages of increasing difficulty:
+
+* Each stage has five interconnected scenes. You can freely navigate between scenes through skull entry ports. However, you must complete the entire stage before advancing to the next.
+
+* In total, the game encompasses one hundred distinct action screens, but our team would pay tribute with one stage.

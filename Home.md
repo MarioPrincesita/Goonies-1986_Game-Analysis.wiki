@@ -8,7 +8,7 @@ The Goonies is a platform game based on the movie in which the player takes the 
 
 The creation of this game involved building it entirely from the ground up using the C++ programming language and exploiting the capabilities of the [Raylib library](https://www.raylib.com). Sprites and music from the original game were extracted and incorporated into this version. The game encompasses the initial stage found in the original game.
 
-## About us
+## About us - _RetroRevolve_
 
 > **Programmer, QA and Artist**: Mario Martos Rodríguez
 

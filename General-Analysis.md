@@ -71,6 +71,8 @@ With its inception in the early 1980s, the MSX (Machine with Software eXchangeab
 
 ## MSX Hardware
 
+![msx-hardware-catalogue large](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/assets/159776319/036561ca-c1cf-4827-adaa-7e9c3c1e9c7b)
+
 ### Central Processing Unit (CPU):
 
 The MSX architecture is powered by the Zilog Z80 processor, renowned for its compatibility with the Intel 8080 and its efficient operation. Running at a clock speed typically around 3.58 MHz, the Z80 ensures robust performance and compatibility with a wide range of software titles.
@@ -87,7 +89,6 @@ Memory management is a cornerstone of the MSX architecture. With RAM typically r
 
 Enhancing the multimedia experience on the MSX is the PSG (Programmable Sound Generator) chip. Capable of producing rich soundscapes with three square wave sound channels and one noise channel, the PSG adds depth and immersion to gaming and multimedia applications.
 
-
 ### Expansion and Connectivity:
 
 The MSX hardware offers expandability through its expansion slots, accommodating cartridges and peripherals. This facilitates integration with floppy disk drives, printers, MIDI devices, and more, extending the functionality and versatility of the MSX platform.
@@ -96,3 +97,5 @@ The MSX hardware represents a pivotal chapter in the evolution of home computing
 It leaves a lasting legacy in the realm of home computing, fostering a vibrant community of enthusiasts, developers, and retro-gamers. 
 
 With its powerful CPU, advanced graphics capabilities, efficient memory management, and immersive audio experience, the MSX remains an iconic symbol of innovation and creativity and continues to captivate and inspire users worldwide, embodying a timeless charm and innovation in computing history.
+
+

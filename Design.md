@@ -84,13 +84,10 @@ Shields, enchantments, puzzles, hyper shoes, helmets, torches, time-stopping dev
 
 ## Controls
 
-Move left and right  ➜ Left and right directional buttons.
-
-Jump diagonally left and right  ➜ Jump + left or right directional buttons.
-
-Move up and down on a rope ➜ Up and down directional buttons while climbing a rope.
-
-Jump  ➜ Up directional button
-
-Punch ➜ Spacebar or shot button
-
+| **Action** | **Input** |
+| :---: | --- |
+| Move left and right | Left and right directional buttons |
+| Jump diagonally left and right | Jump + left or right directional buttons |
+| Move up and down on a rope | Up and down directional buttons while climbing a rope |
+| Jump | Up directional button |
+| Punch | Spacebar or shot button |

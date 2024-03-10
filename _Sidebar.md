@@ -1,7 +1,11 @@
 Index
 
-1. General
-2. Design
-3. UI
-4. Audio
-5. Art
+1. [General analysis](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/wiki/Art)
+
+2. [Design](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/wiki/Design)
+
+3. [UI](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/wiki/UI)
+
+4. [Audio](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/wiki/Audio)
+
+5. [Art](https://github.com/MarioPrincesita/Goonies-1986_Game-Analysis/wiki/Art)

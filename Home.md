@@ -10,12 +10,12 @@ The creation of this game involved building it entirely from the ground up using
 
 ## About us
 
-> **ROL QUE INTERPRETA**: Mario Martos Rodríguez
+> **Programmer and Artist**: Mario Martos Rodríguez
 
 GitHub: [@MarioPrincesita](https://github.com/MarioPrincesita)
 
 
-> **ROL QUE INTERPRETA**: Dídac Sillue Cecilia
+> **Programmer and Designer*: Dídac Sillue Cecilia
 
 GitHub: [@digui048](https://github.com/digui048)
 

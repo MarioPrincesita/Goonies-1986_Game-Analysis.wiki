@@ -82,4 +82,15 @@ Within these pouches lie various tools to aid in the Goonies' rescue mission. Ho
 > ### Additional treasures consist of...
 Shields, enchantments, puzzles, hyper shoes, helmets, torches, time-stopping devices, and magical capes. Each item has distinct effects on the enemy, and its impact may vary based on its color. Solve the mystery to unveil these valuable items!
 
+## Controls
+
+Move left and right  ➜ Left and right directional buttons.
+
+Jump diagonally left and right  ➜ Jump + left or right directional buttons.
+
+Move up and down on a rope ➜ Up and down directional buttons while climbing a rope.
+
+Jump  ➜ Up directional button
+
+Punch ➜ Spacebar or shot button
 

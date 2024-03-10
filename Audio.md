@@ -19,7 +19,6 @@ Here there is all the FX sounds you hear along the first stage:
 
 | Action | Sound |
 | :---: | --- |
-
 | Jump | Jump |
 | Hit | Hit |
 | Rescue | Rescue |

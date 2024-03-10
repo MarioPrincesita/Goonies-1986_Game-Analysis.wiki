@@ -10,7 +10,7 @@ The creation of this game involved building it entirely from the ground up using
 
 # About us
 
-Mario  Martos Rodríguez - @MarioPrincesita
+Mario  Martos Rodríguez - [@MarioPrincesita](https://github.com/MarioPrincesita)
 
-Dídac Sillue Cecilia - @digui048
+Dídac Sillue Cecilia - [@digui048](https://github.com/digui048)
 

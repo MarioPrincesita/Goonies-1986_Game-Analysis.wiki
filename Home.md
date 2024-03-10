@@ -18,16 +18,16 @@ Dídac Sillue Cecilia - [@digui048](https://github.com/digui048)
 **AQUI FALTA PONER LA FOTO DE EQUIPO**
 
 
-1. Index
+Index
 
-2. General analysis
+1. General analysis
 
-3. Design
+2. Design
 
-4. UI
+3. UI
 
-5. Audio
+4. Audio
 
-6. Art
+5. Art
 
 

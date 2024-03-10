@@ -12,10 +12,6 @@ It was first released on the Japanese Famicom in 1986 and quickly ported to the 
 
 <img src="https://www.giantbomb.com/a/uploads/scale_small/9/93770/2362071-nes_milonssecretcastle.jpg" width="400" height="600" /> 
 
-
-<img src="https://www.giantbomb.com/a/uploads/original/0/4231/1006411-4.png" width="350" height="300" /> <img src="https://www.giantbomb.com/a/uploads/original/0/4231/1006407-2.png" width="350" height="300" />
-
-
 >_Released Nov 13, 1986_
 
 
@@ -23,34 +19,31 @@ Milon's Secret Castle is a platforming game for the NES released by Hudson Soft 
 
 The game takes place in the land of Hudson, where an evil warlord has arrived from the North and has robbed the people of all the music instruments that they use to communicate. Players take control of Milon who is tasked with entering the secret castle to save Princess Eliza. To do so, the player must venture through multiple rooms and slowly work up the four floors of the castle. The game has a music theme to it, as the people are supposed to communicate with musical instruments.
 
+
+<img src="https://www.giantbomb.com/a/uploads/original/0/4231/1006411-4.png" width="350" height="300" /> <img src="https://www.giantbomb.com/a/uploads/original/0/4231/1006407-2.png" width="350" height="300" />
+
 ## Zorro
 <img src="https://www.giantbomb.com/a/uploads/scale_small/7/73970/2412279-zorro_front.jpg" width="400" height="600" /> 
+
+>_Released Nov 13, 1986_
+
+
+In Zorro, the player is put in the role of the hero by the same name, fighting his way through 2D-levels - mostly against the backdrop of an old hotel and the desert (as well as cave) - to rescue a sweet young ‘señorita’ from the claws of an evil villain. 
+
+The game features lots of puzzle solving, apart from classic Jump N Run elements, which in its part features the classic set up of many platforms and even more ladders to climb up. Zorro has the ability to use found objects to overcome obstacles and make do with patrolling enemies.
 
 
 <img src="https://i.ytimg.com/vi/FVGi3lXEPXs/maxresdefault.jpg" width="400" height="300" /> <img src="https://s.uvlist.net/l/y2005/7/2682.jpg" width="400" height="300" />
 
-
->_Released Nov 13, 1986_
-
-
-In Zorro, the player is put in the role of the hero by the same name, fighting his way through 2D-levels - mostly against the backdrop of an old hotel and the desert (as well as cave) - to rescue a sweet young ‘señorita’ from the claws of an evil villain. 
-
-The game features lots of puzzle solving, apart from classic Jump N Run elements, which in its part features the classic set up of many platforms and even more ladders to climb up. Zorro has the ability to use found objects to overcome obstacles and make do with patrolling enemies.
-
 ## Mappy
 <img src="https://m.media-amazon.com/images/M/MV5BMTZhMzZiYjgtOWU3NS00MmIyLTljZWItNmM0MDk4NjAyNDVlXkEyXkFqcGdeQXVyNzg5OTk2OA@@._V1_FMjpg_UX1000_.jpg" width="400" height="600" /> 
 
+>_Released Mar 25, 1983_
+
+
+In Mappy, the player is the titular police mouse, whose goal is to recover stolen electronics stashed away in Nyamco's hideout. To do so, he'll have to avoid Nyamco and his kitty flunkies, the Mewkies. Mappy can slow them down by shoving a door in their face, ringing a bell to stun them, or even get rid of them for good by putting them in the microwave.
 
 <img src="https://www.retrogames.cz/games/008/NES_02.gif" width="400" height="300" /> <img src="https://www.retrogames.cz/games/008/NES_03.gif" width="400" height="300" />
-
-
->_Released Nov 13, 1986_
-
-
-In Zorro, the player is put in the role of the hero by the same name, fighting his way through 2D-levels - mostly against the backdrop of an old hotel and the desert (as well as cave) - to rescue a sweet young ‘señorita’ from the claws of an evil villain. 
-
-The game features lots of puzzle solving, apart from classic Jump N Run elements, which in its part features the classic set up of many platforms and even more ladders to climb up. Zorro has the ability to use found objects to overcome obstacles and make do with patrolling enemies.
-
 
 
 

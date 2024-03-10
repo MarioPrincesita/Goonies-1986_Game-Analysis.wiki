@@ -20,4 +20,6 @@ In essence, "The Goonies" for the MSX delivers a rich and engaging experience th
 
 # Sprites
 
+To acquire the sprites, we stumbled upon a substantial, jumbled sprite sheet from the game online. Subsequently, we utilized Adobe Photoshop to eliminate the background and meticulously arranged the sprites into distinct sprite sheets.
 
+Click here to access all the sprites.

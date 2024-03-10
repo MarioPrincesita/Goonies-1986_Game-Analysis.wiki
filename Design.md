@@ -16,3 +16,6 @@ This game has five separate stages of increasing difficulty:
 * Each stage has five interconnected scenes. You can freely navigate between scenes through skull entry ports. However, you must complete the entire stage before advancing to the next.
 
 * In total, the game encompasses one hundred distinct action screens, but our team would pay tribute with one stage.
+
+<img src="http://msxsolutions.msxblue.com/maps/goonies.png" width="500" height="500" />
+
